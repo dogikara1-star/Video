@@ -1,0 +1,197 @@
+{
+ "title": {
+  "dur": 19.583541666666665,
+  "sents": [
+   [
+    "Around twenty-five sixty B.C., on the Giza plateau in Egypt, workers finished a tomb for the pharaoh Khufu.",
+    0.0,
+    7.654333333333334
+   ],
+   [
+    "At about one hundred and forty-six meters tall, the Great Pyramid would remain the tallest structure built by humans for nearly four thousand years.",
+    7.934333333333334,
+    17.877916666666668
+   ],
+   [
+    "So how did they do it?",
+    18.157916666666665,
+    19.583541666666665
+   ]
+  ]
+ },
+ "scale": {
+  "dur": 14.2385,
+  "sents": [
+   [
+    "First, the scale.",
+    0.0,
+    1.0954583333333334
+   ],
+   [
+    "The pyramid contains roughly two point three million stone blocks, most weighing a couple of tons.",
+    1.3754583333333334,
+    7.756291666666667
+   ],
+   [
+    "If it really took about twenty years, that means setting a block every few minutes, day after day.",
+    8.036291666666667,
+    14.2385
+   ]
+  ]
+ },
+ "plan": {
+  "dur": 14.230291666666666,
+  "sents": [
+   [
+    "It started with planning.",
+    0.0,
+    1.3861666666666668
+   ],
+   [
+    "Builders leveled the bedrock base, and lined up the four sides with north, south, east and west, accurate to a tiny fraction of a degree, most likely by watching the stars.",
+    1.6661666666666668,
+    14.230291666666668
+   ]
+  ]
+ },
+ "quarry": {
+  "dur": 19.330791666666666,
+  "sents": [
+   [
+    "Most of the stone was cut right on the plateau.",
+    0.0,
+    2.761791666666667
+   ],
+   [
+    "Workers used copper chisels, wooden wedges, and pounders of hard dolerite.",
+    3.0417916666666667,
+    8.269791666666666
+   ],
+   [
+    "Fine white limestone for the outer casing came from Tura, across the Nile.",
+    8.549791666666668,
+    13.453791666666667
+   ],
+   [
+    "Granite for the King's Chamber came from Aswan, about eight hundred kilometers to the south.",
+    13.733791666666669,
+    19.33079166666667
+   ]
+  ]
+ },
+ "boat": {
+  "dur": 18.837375,
+  "sents": [
+   [
+    "Heavy stone traveled by water.",
+    0.0,
+    1.9199166666666667
+   ],
+   [
+    "In twenty thirteen, archaeologists found the oldest inscribed papyri ever discovered: the Diary of Merer.",
+    2.1999166666666667,
+    9.9605
+   ],
+   [
+    "It is the logbook of an official whose crew shipped Tura limestone to Giza, along canals and into a harbor near the building site.",
+    10.240499999999999,
+    18.837375
+   ]
+  ]
+ },
+ "sledge": {
+  "dur": 16.804791666666667,
+  "sents": [
+   [
+    "On land, blocks rode on wooden sledges, pulled by teams with ropes.",
+    0.0,
+    4.730541666666666
+   ],
+   [
+    "An Egyptian tomb painting shows a man pouring water in front of a sledge.",
+    5.010541666666667,
+    9.597041666666666
+   ],
+   [
+    "Modern experiments show why: sand with the right amount of water can cut the pulling force roughly in half.",
+    9.877041666666667,
+    16.804791666666667
+   ]
+  ]
+ },
+ "ramp": {
+  "dur": 22.366666666666667,
+  "sents": [
+   [
+    "How the blocks were raised is still debated.",
+    0.0,
+    2.597875
+   ],
+   [
+    "Some experts argue for a long straight ramp, others for ramps that zigzag up one face, or spiral around the pyramid.",
+    2.8778750000000004,
+    11.317833333333333
+   ],
+   [
+    "In twenty eighteen, a steep ramp from Khufu's time was found at the Hatnub quarry, with post holes on both sides, perhaps used like a simple pulley system.",
+    11.597833333333334,
+    22.366666666666667
+   ]
+  ]
+ },
+ "workers": {
+  "dur": 20.37575,
+  "sents": [
+   [
+    "And who did the work?",
+    0.0,
+    1.3225416666666667
+   ],
+   [
+    "Not slaves, despite the legend.",
+    1.6025416666666668,
+    3.6664166666666667
+   ],
+   [
+    "Near the pyramids, archaeologists uncovered a town for the workers, with bakeries, storerooms, and tombs where they were buried with honor.",
+    3.9464166666666665,
+    12.975291666666665
+   ],
+   [
+    "These were organized crews of skilled craftsmen and rotating laborers, fed with bread, beer, and meat.",
+    13.255291666666665,
+    20.375749999999996
+   ]
+  ]
+ },
+ "casing": {
+  "dur": 13.204375,
+  "sents": [
+   [
+    "Finally, the pyramid was wrapped in polished white limestone, so the whole surface gleamed in the sun.",
+    0.0,
+    6.374125
+   ],
+   [
+    "Centuries later, most of those casing stones were stripped away and reused in medieval Cairo.",
+    6.6541250000000005,
+    13.204375
+   ]
+  ]
+ },
+ "end": {
+  "dur": 10.564375,
+  "sents": [
+   [
+    "No lost technology, and no secret machines.",
+    0.0,
+    3.198541666666667
+   ],
+   [
+    "Just careful planning, clever logistics, and human muscle, organized on a scale the world had never seen.",
+    3.4785416666666666,
+    10.564375
+   ]
+  ]
+ }
+}

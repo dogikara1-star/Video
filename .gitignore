@@ -1,0 +1,5 @@
+output/
+ComfyUI/
+__pycache__/
+*.pyc
+*.part
